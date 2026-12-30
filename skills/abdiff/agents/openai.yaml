@@ -1,0 +1,4 @@
+interface:
+  display_name: "ABDiff"
+  short_description: "Verify UI screenshots and 3D renders with ABDiff"
+  default_prompt: "Use $abdiff to compare my screenshots against their approved baselines and explain where they differ."

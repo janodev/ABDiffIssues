@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Export settings</title>
+<style>
+  * { box-sizing: border-box }
+  body { margin: 0; padding: 32px; background: #e7eefb; color: #17233c; font: 16px -apple-system, system-ui, sans-serif }
+  main { width: 576px; border-radius: 20px; padding: 24px 28px; background: white; box-shadow: 0 6px 18px #21336012 }
+  header, footer { display: flex; align-items: center; gap: 12px }
+  h1 { font-size: 22px; letter-spacing: -.5px; line-height: 28px; margin: 0 }
+  p { color: #576579; margin: 8px 0 20px; line-height: 22px }
+  svg { color: #405fe4 }
+  footer { justify-content: flex-end; border-top: 1px solid #e3e7ed; padding-top: 18px }
+  button { border: 0; border-radius: 10px; height: 40px; padding: 0 22px; font: inherit; font-weight: 600; background: #eef1f7; color: inherit }
+  #save { background: #3456df; color: white; transform: translateY(6px) }
+</style>
+<main>
+  <header>
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/>
+    </svg>
+    <h1>Export settings</h1>
+  </header>
+  <p>Save future exports as PNG files with a transparent background.</p>
+  <footer><button>Cancel</button><button id="save">Save</button></footer>
+</main>
+</html>
